@@ -1,0 +1,8 @@
+# targets.yaml 示例
+competitors:
+  - name: "竞品A"
+    sitemap_url: "https://competitor-a.com/sitemap.xml"
+    meta_ad_keyword: "Competitor A Brand"
+report_format:
+  - 核心变动数据（新增页面数、新上广告数）
+  - 营销策略推测（他在推什么主打词）
